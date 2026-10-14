@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // --- Nav active state ---
-  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  // --- Nav active state (treat project-*.html as "projects.html") ---
+  const rawPage = window.location.pathname.split("/").pop() || "index.html";
+  const currentPage = rawPage.startsWith("project-") ? "projects.html" : rawPage;
   document.querySelectorAll(".nav-links a").forEach(link => {
     link.classList.toggle("active", link.getAttribute("href") === currentPage);
   });
@@ -35,12 +36,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const nav = document.querySelector(".topnav");
 
   if (overlay) {
-    // Reveal current page smoothly on load
     requestAnimationFrame(() => {
       overlay.classList.add("hidden");
     });
 
-    document.querySelectorAll(".nav-links a").forEach(link => {
+    document.querySelectorAll(".nav-links a, .page-link").forEach(link => {
       link.addEventListener("click", (e) => {
         const href = link.getAttribute("href");
         if (!href || link.classList.contains("active")) return;

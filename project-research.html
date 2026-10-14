@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Churn Prediction Research | Madhuja Suryawanshi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-transition-overlay"><div class="pt-mark"></div></div>
+  <div class="avatar-bg-photo"><img src="assets/images/avatar-bg.png" alt="" /></div>
+
+  <nav class="topnav">
+    <a href="index.html" class="logo"><img src="assets/images/avatar-bg.png" alt="MS" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-resume">
+        <a href="assets/resume.pdf" download title="Download Resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+        </a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="main">
+    <section class="panel fade-in">
+      <a href="projects.html" class="back-link page-link">&larr; Back to Projects</a>
+
+      <div class="detail-header">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h1>Understanding Consumer Attrition: Churn Prediction & Segmentation</h1>
+      </div>
+      <p class="detail-type">Research Paper · 2026</p>
+
+      <div class="detail-content">
+        <p>
+          A data-driven research project analyzing customer churn using real-world
+          e-commerce transaction data, combining statistical feature engineering,
+          machine learning model comparison, and explainable AI to translate findings
+          into actionable business segments.
+        </p>
+
+        <ul>
+          <li>Engineered RFM (Recency, Frequency, Monetary) features on 800K+ transaction records from the Online Retail II dataset, deriving a recency-based churn label</li>
+          <li>Trained and compared Logistic Regression, Random Forest, and XGBoost models</li>
+          <li>Selected Logistic Regression as the final model (Recall 0.82, ROC-AUC 0.78), using a recall-first, business-cost-aware evaluation approach — prioritizing catching actual churners over raw accuracy</li>
+          <li>Applied SHAP (SHapley Additive exPlanations) analysis to interpret model decisions, identifying purchase frequency as the top churn driver</li>
+          <li>Translated findings into an RFM-based customer segmentation dashboard in Power BI, making the results usable for business decision-making</li>
+          <li>Authored the full paper with a literature review and methodology, targeting journal publication</li>
+        </ul>
+
+        <div class="tech-row">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">Power BI</span>
+          <span class="tech-chip">SHAP</span>
+          <span class="tech-chip">scikit-learn</span>
+        </div>
+
+        <p class="note-text">This project is a written research paper rather than a deployed application, so no GitHub/live link is listed here.</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
