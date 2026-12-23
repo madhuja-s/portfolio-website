@@ -1,0 +1,245 @@
+/* =====================================================
+   YOUR CONTENT LIVES HERE.
+   Add a project, skill group or role below and every
+   count on the site (cards, badges, stats) updates itself.
+   ===================================================== */
+window.PORTFOLIO = {
+  name: "Madhuja Suryawanshi",
+  tagline: "Aspiring Business Analyst | AI & Data Science Student",
+  subtext: "Turning data into stories that drive decisions.",
+  photo: "assets/images/profile.jpg",
+  logo: "assets/images/avatar-bg.png",
+  resume: "assets/resume.pdf",
+
+  about: {
+    intro: "I'm Madhuja — a <strong>final-year AI &amp; Data Science student</strong> (with a Cybersecurity minor) who's more interested in what data says than in the code that gets it there. I like turning messy numbers into a story someone can actually act on, which is what pulled me toward <strong>Business Analytics</strong> in the first place.",
+    facts: [
+      "📍 Chh. Sambhajinagar, India",
+      "🎓 Exp. Graduation Sept 2027",
+      "💼 Seeking BA / DA roles",
+      "🗣 English · Marathi · Hindi"
+    ],
+    quote: "Turning messy numbers into a story someone can actually act on.",
+    more: [
+      "I have hands-on experience across <strong>data analytics, machine learning, and full-stack development</strong> — skilled in Power BI, SQL, Python, and Excel, with experience building end-to-end analytics solutions, from a research paper on churn prediction to real-world dashboards and cybersecurity tools. My projects range from <strong>PassShield</strong>, an integrated password security and behavioral risk analytics system, to <strong>LandChain</strong>, a blockchain-based land registry system — but the thread running through all of them is the same: making complicated systems easier to understand.",
+      "That's also why I'm working toward a <strong>Master's in Business Analytics</strong> abroad — <em>Aalto University in Finland</em> is the goal — to build on that with a sharper strategic and consumer-behavior lens.",
+      "Outside of academics, I swim six days a week and spend a fair bit of time in Canva, sketching out designs just because I like how a good layout feels."
+    ]
+  },
+
+  education: [
+    {
+      date: "2023 – Present (Exp. Sept 2027)",
+      title: "B.Tech, AI & Data Science (Minor: Cyber Security)",
+      org: "MGM's Jawaharlal Nehru College of Engineering (JNEC), Chhatrapati Sambhajinagar, Maharashtra"
+    },
+    {
+      date: "2021 – 2023",
+      title: "Higher Secondary Education",
+      org: "Vidhyadham Science Junior College"
+    },
+    {
+      date: "Primary & Secondary Education",
+      title: "Podar International School (CBSE)",
+      org: ""
+    }
+  ],
+
+  skills: [
+    { title: "Data & Analytics", icon: "chart", items: ["SQL", "Power BI", "Microsoft Excel", "Data Visualization", "RFM Analysis"] },
+    { title: "Machine Learning", icon: "chip", items: ["Logistic Regression", "Random Forest", "XGBoost", "SHAP", "SMOTE"] },
+    { title: "Programming", icon: "code", items: ["Python", "C", "Git / GitHub"] },
+    { title: "Web & Blockchain", icon: "globe", items: ["React.js", "Solidity (basics)", "HTML/CSS/JS"] },
+    { title: "Languages", icon: "chat", items: ["English", "Marathi", "Hindi", "German", "Finnish"] }
+  ],
+
+  experience: [
+    {
+      date: "Dec 2025 – Jan 2026",
+      role: "Data Visualization Intern",
+      org: "Cognifyz Technologies",
+      points: [
+        "Worked with real-world datasets to clean, analyze, and visualize data",
+        "Created charts and dashboards to communicate insights clearly",
+        "Supported data-driven reporting for business use cases"
+      ]
+    },
+    {
+      date: "Jan 2026 – Jan 2027",
+      role: "HOD Nominee",
+      org: "MGM's JNEC",
+      points: ["Represented the Department of Electronics & Telecommunication in annual college events"]
+    },
+    {
+      date: "Jan 2026 – Feb 2026",
+      role: "Head, Department at Glance",
+      org: "MGM's JNEC",
+      points: ["Led department's entry in an inter-departmental cultural competition; won 3rd prize (₹3,000)"]
+    },
+    {
+      date: "Jan 2026",
+      role: "Student Panelist, International Conclave on Sustainable Technology",
+      org: "MGM's JNEC",
+      points: ["Selected to present research on Bio-inspired Engineering and Nature-based Solutions"]
+    }
+  ],
+
+  projects: [
+    {
+      id: "research",
+      short: "Churn Research",
+      icon: "trend",
+      type: "Research Paper",
+      title: "Understanding Consumer Attrition: Churn Prediction & Segmentation",
+      summary: [
+        "Engineered RFM features on 800K+ transaction records from the Online Retail II dataset",
+        "Compared Logistic Regression, Random Forest, and XGBoost; selected Logistic Regression (Recall 0.82, ROC-AUC 0.78) using a recall-first evaluation",
+        "Applied SHAP analysis to identify purchase frequency as the top churn driver",
+        "Built an RFM-based customer segmentation dashboard in Power BI; targeting journal publication"
+      ],
+      tech: ["Python", "Power BI", "SHAP"],
+      detail: {
+        type: "Research Paper · 2026",
+        intro: "A data-driven research project analyzing customer churn using real-world e-commerce transaction data, combining statistical feature engineering, machine learning model comparison, and explainable AI to translate findings into actionable business segments.",
+        points: [
+          "Engineered RFM (Recency, Frequency, Monetary) features on 800K+ transaction records from the Online Retail II dataset, deriving a recency-based churn label",
+          "Trained and compared Logistic Regression, Random Forest, and XGBoost models",
+          "Selected Logistic Regression as the final model (Recall 0.82, ROC-AUC 0.78), using a recall-first, business-cost-aware evaluation approach that prioritizes catching actual churners over raw accuracy",
+          "Applied SHAP (SHapley Additive exPlanations) analysis to interpret model decisions, identifying purchase frequency as the top churn driver",
+          "Translated findings into an RFM-based customer segmentation dashboard in Power BI, making the results usable for business decision-making",
+          "Authored the full paper with a literature review and methodology, targeting journal publication"
+        ],
+        tech: ["Python", "Power BI", "SHAP", "scikit-learn"],
+        links: [],
+        note: "This project is a written research paper rather than a deployed application, so no GitHub/live link is listed here."
+      }
+    },
+    {
+      id: "passshield",
+      short: "PassShield",
+      icon: "shield",
+      type: "Cybersecurity",
+      title: "PassShield",
+      summary: [
+        "Password strength analyzer and breach checker with a business-relevant analytics layer",
+        "Power BI dashboard with KPI cards and 4 visualizations"
+      ],
+      tech: ["Python", "Power BI"],
+      detail: {
+        type: "Cybersecurity Minor Project",
+        intro: "An integrated password security and behavioral risk analytics system built for my Cybersecurity minor — going beyond a simple strength checker to give business-relevant reporting on password hygiene trends.",
+        points: [
+          "Built a password strength analyzer and breach checker that evaluates passwords against common security criteria and known breach patterns",
+          "Added an analytics layer that logs and aggregates results for reporting purposes",
+          "Designed a Power BI dashboard with KPI cards (Total Passwords Analyzed, Avg. Password Length, Avg. Strength Score, Breached Passwords)",
+          "Included 4 visualizations: Strength Distribution, Breached vs Safe, Length vs Strength, and Analyses Over Time"
+        ],
+        tech: ["Python", "Power BI"],
+        links: [{ label: "GitHub Repo", url: "https://github.com/madhuja-s/PassShield", kind: "github" }],
+        note: ""
+      }
+    },
+    {
+      id: "landchain",
+      short: "LandChain",
+      icon: "chain",
+      type: "Blockchain",
+      title: "LandChain",
+      summary: [
+        "Sole frontend developer; 4-view React SPA with MetaMask wallet connection and a React-Leaflet map",
+        "Connected to a Solidity smart contract on Sepolia and a Node.js/Ethers.js backend with IPFS integrity verification"
+      ],
+      tech: ["React", "Solidity", "IPFS"],
+      detail: {
+        type: "Blockchain-Based Land Registry System · Team Project (3 members)",
+        intro: "A blockchain-based land registry built with a team of three, designed to bring transparency and tamper-proof record-keeping to land registration and transfer. I was the sole frontend developer on this project.",
+        points: [
+          "Built a 4-view React single-page application: Home, Register, Search, and Transfer",
+          "Integrated MetaMask wallet connection for blockchain interactions directly from the browser",
+          "Added a React-Leaflet map view with Nominatim geocoding to visualize land parcels",
+          "Connected the frontend to a Solidity smart contract deployed on the Ethereum Sepolia testnet",
+          "Linked to a Node.js/Ethers.js backend with IPFS document integrity verification",
+          "Completed end-to-end integration and testing across the frontend, backend, and smart contract layers"
+        ],
+        tech: ["React", "Solidity", "Ethers.js", "IPFS"],
+        links: [{ label: "GitHub Repo", url: "https://github.com/madhavidayma21/blockchain-land-registry", kind: "github" }],
+        note: "Team repository — I contributed as the sole frontend developer."
+      }
+    },
+    {
+      id: "tracko",
+      short: "Tracko",
+      icon: "tracker",
+      type: "Productivity App",
+      title: "Tracko",
+      summary: [
+        "Personal routine and finance tracker with daily/weekly/monthly resets and a notebook-style interface (page-flip navigation)",
+        "Google/email authentication, customizable goal areas, income/expense/savings tracking with budgets and recurring bills",
+        "Encrypted vault for private notes and finances; deployed on Firebase Hosting"
+      ],
+      tech: ["React", "Firebase", "PWA"],
+      detail: {
+        type: "Personal Project · Routine & Finance Tracker",
+        intro: "A personal productivity app combining daily/weekly/monthly routine tracking with a built-in finance tracker, wrapped in a notebook-style interface with page-flip navigation between sections.",
+        points: [
+          "Google and email authentication with secure sign-up/sign-in",
+          "Customizable goal areas with daily, weekly, and monthly reset cycles",
+          "Income, expense, and savings tracking with budgets and recurring bill reminders",
+          "Encrypted \"vault\" feature for storing private notes and finances securely",
+          "In-app reminder notifications to stay on top of routines and bills",
+          "Deployed on Firebase Hosting, with a mobile-friendly layout and installable PWA support",
+          "Live-tested with friends, with fixes applied based on real feedback"
+        ],
+        tech: ["React", "Firebase", "PWA"],
+        links: [
+          { label: "Live App", url: "https://routine-money-tracker.web.app", kind: "live" },
+          { label: "GitHub Repo", url: "https://github.com/madhuja-s/Tracko", kind: "github" }
+        ],
+        note: ""
+      }
+    },
+    {
+      id: "portfolio",
+      short: "This Portfolio",
+      icon: "globe",
+      type: "Web Development",
+      title: "This Portfolio Website",
+      summary: [
+        "Built from scratch with plain HTML, CSS and JavaScript, plus a real-time 3D background in Three.js",
+        "Game-style rotating 3D menu, 3D page transitions, and content-driven pages",
+        "Version-controlled and deployed via GitHub Pages"
+      ],
+      tech: ["HTML", "CSS", "JavaScript", "Three.js"],
+      detail: {
+        type: "Personal Project · Web Development",
+        intro: "The very site you're browsing right now — designed and built from scratch with no frameworks, as a single-page experience with a real-time 3D scene running behind everything.",
+        points: [
+          "A real-time 3D background built with Three.js: a glowing wireframe gyroscope, a particle starfield and a moving grid that react to your cursor",
+          "A car-select style rotating 3D ring menu that you can drag, swipe, scroll or use with arrow keys",
+          "3D page transitions with a warp effect as the camera moves between sections",
+          "Content-driven pages: every project, skill and role lives in one data file, and all counts update automatically",
+          "Responsive layout with deep links for every section and project",
+          "Version-controlled with Git and deployed via GitHub Pages"
+        ],
+        tech: ["HTML", "CSS", "JavaScript", "Three.js"],
+        links: [
+          { label: "Live Site", url: "https://madhuja-s.github.io/portfolio-website/", kind: "live" },
+          { label: "GitHub Repo", url: "https://github.com/madhuja-s/portfolio-website", kind: "github" }
+        ],
+        note: ""
+      }
+    }
+  ],
+
+  more: [
+    "Indian States Dashboard (Power BI)",
+    "Coffee Vending Machine (Python)",
+    "Password Generator (Python)"
+  ],
+
+  contact: [
+    { label: "Email", value: "madhujasuryawanshi29@gmail.com", href: "mailto:madhujasuryawanshi29@gmail.com", icon: "mail" },
+    { label: "Phone", value: "+91 8390732978", href: "tel:+918390732978", icon: "phone" },
+    { label: "Location", value: "Chh. Sambhajinagar, Maharashtra, India", href: "", icon: "pin" }
+  ]
+};
